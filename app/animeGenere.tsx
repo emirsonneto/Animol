@@ -46,7 +46,7 @@ export default function AnimeGenere() {
       score={item.score ? item.score.toFixed(1) : "N/A"}
       onPress={() =>
         router.push({
-          pathname: "/AnimeDetails",
+          pathname: "/animeDetails",
           params: { animeId: item.mal_id.toString() }
         })
       }

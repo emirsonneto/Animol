@@ -45,6 +45,14 @@ export default function TabLayout() {
 	)
 	}}
 	/>
-    </Tabs>
+	
+	<Tabs.Screen
+  name="index"
+  options={{
+    href: null, // 👈 ESCONDE
+  }}
+	/>
+
+  </Tabs>
   );
 }
